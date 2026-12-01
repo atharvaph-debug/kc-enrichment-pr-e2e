@@ -9,6 +9,10 @@ snapshot:
   - dataplex-types.global.generic
   - dataplex-types.global.overview
   - dataplex-types.global.queries
+  entryLinks:
+  - related
+  - schema-join
+  - dataplex-types.global.reference
 publishing:
   entries:
   - dataplex-types.global.document
@@ -19,8 +23,12 @@ publishing:
   - dataplex-types.global.generic
   - dataplex-types.global.overview
   - dataplex-types.global.queries
+  entryLinks:
+  - related
+  - schema-join
+  - dataplex-types.global.reference
 reference:
-  scope: bq-dataset.dataplex-demo.andrew_demo1
+  scope: bq-dataset.jasoneliu-joonix-test-project.austin_bikeshare_us_central1
   snapshot:
     entries:
     - dataplex-types.global.bigquery-table
